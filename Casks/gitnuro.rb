@@ -1,11 +1,11 @@
 cask "gitnuro" do
-  version "1.5.0"
-  sha256 "a7c6992136f64115906f935ddd690dd1ba8510d84ee2cd5c095d8858575d0560"
+  version "2.2.0"
+  sha256 "d76d7b619d56d13dc3ca7931ca80f0cf92d814adff6f2cdebf0dcff28aefa587"
 
   name "Gitnuro"
   desc "FOSS multiplatform git client"
   homepage "https://gitnuro.com"
-  url "https://github.com/JetpackDuba/Gitnuro/releases/download/v1.5.0/Gitnuro_macos_v1.5.0.zip"
+  url "https://github.com/JetpackDuba/Gitnuro/releases/download/2.2.0/Gitnuro-macos-apple-sillicon-2.2.0.dmg"
   
   app "Gitnuro.app"
 end
