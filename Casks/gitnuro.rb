@@ -1,6 +1,6 @@
 cask "gitnuro" do
   version "2.3.0"
-  sha256 "c2dff066fc1b2bc7452c95f9b8dde3ec6773a435b15c65db2c13561e88a6b8e3"
+  sha256 "41db65bdb22a1515772b5f2a390d00c4087081ae2ef3e2361610bb59b734683d"
 
   name "Gitnuro"
   desc "FOSS multiplatform git client"
